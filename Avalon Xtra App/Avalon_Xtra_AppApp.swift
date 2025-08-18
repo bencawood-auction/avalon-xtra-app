@@ -6,9 +6,16 @@
 //
 
 import SwiftUI
+import KeychainAccess
+import Firebase
+import FirebaseAuth
 
 @main
-struct Avalon_Xtra_AppApp: App {
+struct AvalonXtraApp: App {
+    init() {
+        FirebaseApp.configure()
+    }
+
     var body: some Scene {
         WindowGroup {
             ContentView()
